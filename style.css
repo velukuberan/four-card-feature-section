@@ -35,7 +35,8 @@
   --font-size-sm: 0.8125rem; /* 13px */
   --font-size-md: 0.9375rem; /* 15px */
   --font-size-lg: 1.25rem; /* 20px */
-  --font-size-xl: 2.25rem; /* 36px */
+  --font-size-xl: 1.5rem; /* 24px */
+  --font-size-2xl: 2.25rem; /* 36px */
 
   /* Line height */
   --line-height-tight: 135%;
@@ -114,6 +115,11 @@ body {
   display: block;
 }
 
+.four-card__text {
+  max-width: 55ch;
+  margin-inline: auto;
+}
+
 .four-card__content {
   margin-top: 4.625rem;
   display: flex;
@@ -163,6 +169,11 @@ body {
 }
 
 @media screen and (min-width: 48rem) {
+  .text-preset-1,
+  .text-preset-2 {
+    font-size: var(--font-size-2xl);
+  }
+
   .four-card__card {
     width: 19.625rem;
   }
@@ -173,6 +184,11 @@ body {
 }
 
 @media screen and (min-width: 90rem) {
+  .text-preset-1,
+  .text-preset-2 {
+    font-size: var(--font-size-2xl);
+  }
+
   .four-card__content {
     flex-direction: row;
   }
