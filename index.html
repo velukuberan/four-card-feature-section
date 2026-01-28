@@ -3,17 +3,95 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- displays site properly based on user's device -->
-
     <link
       rel="icon"
       type="image/png"
       sizes="32x32"
       href="./images/favicon-32x32.png"
     />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
-
     <title>Frontend Mentor | Four card feature section</title>
   </head>
-  <body></body>
+  <body>
+    <main class="container">
+      <section class="four-card">
+        <header class="four-card__header">
+          <h1 class="four-card__title">
+            <span class="text-preset-2">Reliable, efficient delivery</span>
+            <span class="text-preset-1">Powered by Technology</span>
+          </h1>
+          <p class="text-preset-4">
+            Our Artificial Intelligence powered tools use millions of project
+            data points to ensure that your project is successful
+          </p>
+        </header>
+
+        <div class="four-card__content">
+          <article class="four-card__card four-card__card--cyan">
+            <div class="four-card__card-body">
+              <h2 class="text-preset-3 grey">Supervisor</h2>
+              <p class="text-preset-5 light-grey">
+                Monitors activity to identify project roadblocks
+              </p>
+            </div>
+            <img
+              class="four-card__card-icon"
+              src="./images/icon-supervisor.svg"
+              alt="Supervisor icon"
+            />
+          </article>
+
+          <div class="four-card__column">
+            <article class="four-card__card four-card__card--red">
+              <div class="four-card__card-body">
+                <h2 class="text-preset-3 grey">Team Builder</h2>
+                <p class="text-preset-5 light-grey">
+                  Scans our talent network to create the optimal team for your
+                  project
+                </p>
+              </div>
+              <img
+                class="four-card__card-icon"
+                src="./images/icon-team-builder.svg"
+                alt="Team Builder icon"
+              />
+            </article>
+
+            <article class="four-card__card four-card__card--orange">
+              <div class="four-card__card-body">
+                <h2 class="text-preset-3 grey">Karma</h2>
+                <p class="text-preset-5 light-grey">
+                  Regularly evaluates our talent to ensure quality
+                </p>
+              </div>
+              <img
+                class="four-card__card-icon"
+                src="./images/icon-karma.svg"
+                alt="Karma icon"
+              />
+            </article>
+          </div>
+
+          <article class="four-card__card four-card__card--blue">
+            <div class="four-card__card-body">
+              <h2 class="text-preset-3 grey">Calculator</h2>
+              <p class="text-preset-5 light-grey">
+                Uses data from past projects to provide better delivery
+                estimates
+              </p>
+            </div>
+            <img
+              class="four-card__card-icon"
+              src="./images/icon-calculator.svg"
+              alt="Calculator icon"
+            />
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
 </html>
